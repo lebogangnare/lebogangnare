@@ -61,19 +61,24 @@ hands-on projects, continuous learning, and problem-solving.
 
 ---
 
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🔐 CipherEye — Cybersecurity Monitoring Application
 
-A Python-based mini SOC application built with Flask and SQLite.
+A Python-based mini Security Operations Centre (SOC) application developed using Flask and SQLite.
 
-- Developed a web application for security monitoring concepts.
-- Used SQLite for data storage.
-- Applied Python programming and backend development skills.
+**Key Technologies:**
+- Python
+- Flask
+- SQLite
+- HTML, CSS and JavaScript
 
-**Technologies:** Python | Flask | SQLite
+**Focus Areas:** Cybersecurity | Backend Development | Data Management
 
-[View Repository](YOUR_CIPHEREYE_LINK)
+[🔗 View CipherEye Repository](https://github.com/lebogangnare/CipherEye)
 
 ---
 
@@ -81,25 +86,18 @@ A Python-based mini SOC application built with Flask and SQLite.
 
 A Java-based password manager implementing secure password storage using PBKDF2 and AES-GCM encryption.
 
-- Implemented password hashing and encryption.
-- Applied secure application development principles.
-- Wrote automated unit tests.
+**Key Technologies:**
+- Java
+- Maven
+- JUnit
 
-**Technologies:** Java | Maven | JUnit
+**Focus Areas:** Application Security | Encryption | Secure Coding | Unit Testing
 
-[View Repository](YOUR_PASSWORD_MANAGER_LINK)
+[🔗 View Password Manager Repository](https://github.com/lebogangnare/Password-Manager)
 
 ---
 
-### 💼 CareerPilot — Job Search Assistant
+### 💼 More Projects Coming Soon
 
-A Python-based job search assistant developed using FastAPI.
-
-- Built backend API functionality.
-- Integrated job search functionality.
-- Developed and executed automated tests.
-
-**Technologies:** Python | FastAPI | Pytest
-
-[View Repository](YOUR_CAREERPILOT_LINK)
+Currently expanding my portfolio through practical software development and cybersecurity projects.
 
