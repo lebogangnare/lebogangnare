@@ -130,3 +130,14 @@ Currently expanding my portfolio through practical software development and cybe
   <img src="https://streak-stats.demolab.com?user=lebogangnare&theme=tokyonight&hide_border=true" />
 </p>
 
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [@lebogangnare](https://github.com/lebogangnare)
+- **LinkedIn:** Lebogang Nare
+
+I'm always interested in learning, collaborating and exploring opportunities in software development and cybersecurity.
+
+
