@@ -101,3 +101,32 @@ A Java-based password manager implementing secure password storage using PBKDF2 
 
 Currently expanding my portfolio through practical software development and cybersecurity projects.
 
+
+---
+
+## 🎓 Certifications & Professional Development
+
+- **Cisco Introduction to Cybersecurity**
+  - Foundational cybersecurity concepts, threats and security awareness.
+
+- **WeThinkCode_ Generative AI Course**
+  - Introduction to Generative AI and its practical applications.
+
+- **WeThinkCode_**
+  - Currently developing practical skills in software engineering, programming, databases and application development.
+
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lebogangnare&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lebogangnare&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lebogangnare&theme=tokyonight&hide_border=true" />
+</p>
+
